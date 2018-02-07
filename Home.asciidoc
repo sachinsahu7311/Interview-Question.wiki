@@ -1,0 +1,11 @@
+Welcome to the Interview-Question wiki!
+1) which method call for repeating array.
+2)z index,box size border,
+3)which class use for showing div in mobile bootstrap
+4)call apply bind
+5)clouser
+6) extend method
+7)difference between angular 1 and 2
+8) what is component
+9) how to improve performance in website
+10) 
