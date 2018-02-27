@@ -1,4 +1,5 @@
 [Reference](https://medium.com/@utatti/call-apply-and-bind-in-javascript-685655a79734)
+video https://www.youtube.com/watch?v=TU3l1adbOEc
 # Function
 JavaScript has functional language.A function in java script is an first class object which has a function type.
 
