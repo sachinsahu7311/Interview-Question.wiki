@@ -8,4 +8,19 @@
 . difference between angular 1 and 2
 . what is component
 . how to improve performance in website
+* CSS Pre-Processors: SASS, LESS
+* array data type
+* service factoey
+* form validation and field
+* angular disadvantage
+* javascript data type
+* div and span
+* three div in same line
+* javascript material
+* sort array by default and reverse array
+* stop propagation and prevent default
+* prototype in javascript
+* Custom directive
+* How can I pass variables between controllers?
+
 10) 
