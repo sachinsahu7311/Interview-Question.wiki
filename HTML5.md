@@ -16,4 +16,6 @@
 3. the meta tag is the meta data about the html document but its not renderer in html document.
 4. Its mainly used in SEO
 
-# 
+# ViewPort
+1. The viewport is a virtual area used by the browser rendering engine to determine how content is scaled and sized when it is initially rendered on the current screen.
+2.  
