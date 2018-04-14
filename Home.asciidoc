@@ -22,5 +22,16 @@
 * prototype in javascript
 * Custom directive
 * How can I pass variables between controllers?
-
-10) 
+* If array is [1,2,18,-7,6,-5,2,1]=21 find highest sum of number -> iterate only once
+* If array is [1,3,5,77,12-20,55,3,22-30] get all value in -
+* using set timeout print for loop
+* call 5 api and if any one is fail print message using promise and callback
+* how to load java script synchronous and asynchronous load in html.
+* text middle align always without  using vertical allign
+* if div have width height if give inline-block,block,inline what will be effect to div
+* write closure
+* if five div have 20 px width then give border 3 px then what is happening
+* prototype in javascript deeply
+* how to set browser back button operation in code (window.back).
+* set router in angular
+* cookies,local storage,session storage
