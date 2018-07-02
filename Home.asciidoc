@@ -35,3 +35,8 @@
 * how to set browser back button operation in code (window.back).
 * set router in angular
 * cookies,local storage,session storage
+* Call Stack in javascript
+* Event loop in javascript
+* Design pattern
+* Use of directive 
+* 
