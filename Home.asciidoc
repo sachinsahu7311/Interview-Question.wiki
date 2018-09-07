@@ -41,4 +41,5 @@
 * Use of directive 
 * Compare two objects in javascript
 * Null and undefined
-* 
+* Bootstrap Layout
+* Grid Layout
