@@ -39,4 +39,6 @@
 * Event loop in javascript
 * Design pattern
 * Use of directive 
+* Compare two objects in javascript
+* Null and undefined
 * 
