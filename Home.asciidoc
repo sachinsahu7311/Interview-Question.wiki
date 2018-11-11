@@ -43,3 +43,6 @@
 * Null and undefined
 * Bootstrap Layout
 * Grid Layout
+* String in javascript
+* how string conversion happening
+* how to find complexity in program
