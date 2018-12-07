@@ -47,3 +47,8 @@
 * how string conversion happening
 * how to find complexity in program
 https://blog.webf.zone/front-end-javascript-interviews-in-2018-19-e17b0b10514[Latest question in medium]
+
+written practise
+http://www.pskills.org/testresult.jsp
+https://www.sanfoundry.com/javascript-mcqs-web-browsers-i/
+http://mcqspdfs.blogspot.com/2013/08/60-top-javascript-multiple-choice.html
