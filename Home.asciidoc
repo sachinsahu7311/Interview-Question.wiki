@@ -58,3 +58,5 @@ http://mcqspdfs.blogspot.com/2013/08/60-top-javascript-multiple-choice.html
 Map reduce https://codeburst.io/write-beautiful-javascript-with-%CE%BB-fp-es6-350cd64ab5bf
 
 this keybord https://blog.bitsrc.io/what-is-this-in-javascript-3b03480514a7
+
+javascript proxy https://codeburst.io/why-to-use-javascript-proxy-5cdc69d943e3
