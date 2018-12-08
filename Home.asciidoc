@@ -60,3 +60,5 @@ Map reduce https://codeburst.io/write-beautiful-javascript-with-%CE%BB-fp-es6-35
 this keybord https://blog.bitsrc.io/what-is-this-in-javascript-3b03480514a7
 
 javascript proxy https://codeburst.io/why-to-use-javascript-proxy-5cdc69d943e3
+
+Generator-Yield/Next & Async-Await https://codeburst.io/javascript-generator-yield-next-async-await-e428b0cb52e4
