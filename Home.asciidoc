@@ -62,3 +62,40 @@ this keybord https://blog.bitsrc.io/what-is-this-in-javascript-3b03480514a7
 javascript proxy https://codeburst.io/why-to-use-javascript-proxy-5cdc69d943e3
 
 Generator-Yield/Next & Async-Await https://codeburst.io/javascript-generator-yield-next-async-await-e428b0cb52e4
+
+* $apply, $watch and $digest in angularjs.
+* Nested Routing 
+* Databinding
+* Custom Directive.
+* Generate Dynamic text field on button click.
+* Different between UI-Routing and Ng-Routing.
+* Selector in css.
+* Box model, pseudo classes.
+* Cache
+* httpbackend in angularjs.
+* Html5 Api.
+* Overloading in JS.
+* Hoisting
+* Navigation in html.
+* Filter for searching in angularjs.
+* Localstorage, Cookiess and Sesion.
+* Factory Method.
+* Why used ng-source
+* Document.ready and window.ready.
+* $resources in angularjs.
+* how to reduce digest cycle time.
+* Linking function in angularjs.
+* Scope heirarchy and how many score used in angularjs.
+* $q in angularjs.
+* Display none and Display hide in css.
+* Encapsulation in angularjs.
+* Singleton Object.
+* Different between callback and promises.
+* How to create svg image.
+* How to restrict $watch.
+* How to load large number of images.
+* $broadcast, $emit, $on.
+* Different between div and header.
+* Different ways to hide id in css.
+* ng-repeat  and ng-options.
+ 
