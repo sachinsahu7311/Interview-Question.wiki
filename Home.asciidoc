@@ -98,4 +98,5 @@ Generator-Yield/Next & Async-Await https://codeburst.io/javascript-generator-yie
 * Different between div and header.
 * Different ways to hide id in css.
 * ng-repeat  and ng-options.
+* Count duplicate number in javascript
  
