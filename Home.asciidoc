@@ -101,5 +101,6 @@ Generator-Yield/Next & Async-Await https://codeburst.io/javascript-generator-yie
 * Count duplicate number in javascript
 * Share data between one component to other component
 * foreach reduce filter when used
-* 
+* Multi threaded javascript  
+* Compare React with other JavaScript frameworks.  
  
