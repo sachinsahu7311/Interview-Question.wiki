@@ -76,31 +76,44 @@ Generator-Yield/Next & Async-Await https://codeburst.io/javascript-generator-yie
 * Html5 Api.
 * Overloading in JS.
 * Hoisting
-* Navigation in html.
-* Filter for searching in angularjs.
-* Localstorage, Cookiess and Sesion.
+* Navigation in HTML.
+* Filter for searching in angular js.
+* Local Storage, Cookies, and Session.
 * Factory Method.
 * Why used ng-source
 * Document.ready and window.ready.
-* $resources in angularjs.
+* $resources in angular js.
 * how to reduce digest cycle time.
-* Linking function in angularjs.
-* Scope heirarchy and how many score used in angularjs.
-* $q in angularjs.
-* Display none and Display hide in css.
-* Encapsulation in angularjs.
+* Linking function in angular js.
+* Scope hierarchy and how many scores used in angular js.
+* $q in angular js.
+* Display none and Display hide in CSS.
+* Encapsulation in angular js.
 * Singleton Object.
 * Different between callback and promises.
-* How to create svg image.
+* How to create SVG image.
 * How to restrict $watch.
-* How to load large number of images.
+* How to load a large number of images.
 * $broadcast, $emit, $on.
 * Different between div and header.
-* Different ways to hide id in css.
-* ng-repeat  and ng-options.
+* Different ways to hide id in CSS.
+* ng-repeat and ng-options.
 * Count duplicate number in javascript
-* Share data between one component to other component
-* foreach reduce filter when used
-* Multi threaded javascript  
+* Share data between one component to other components
+* for each reduce filter when used
+* Multi-threaded javascript  
 * Compare React with other JavaScript frameworks.  
+* Provider and service
+* decorates in typescript
+* Broadcom CSS 
+* show ellipse in text
+* adapter web design
+* content security policy in HTML
+* how the server knows the request is come from browser and mobile
+* semantic tag in HTML and why we use
+* what is your current role in the project.
+* sass in include and import.
+
+
+
  
