@@ -124,6 +124,7 @@ Generator-Yield/Next & Async-Await https://codeburst.io/javascript-generator-yie
 * cookies
 * box shadow
 * this keyword
+* Event loop
 
 
 
