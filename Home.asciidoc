@@ -113,6 +113,19 @@ Generator-Yield/Next & Async-Await https://codeburst.io/javascript-generator-yie
 * semantic tag in HTML and why we use
 * what is your current role in the project.
 * sass in include and import.
+* view child in angular
+* communication between component
+* namespace in typescript
+* Inerface in typescript
+* static type in typescript
+* Javascript single thread or multi
+* filter reduce map
+* css inline inline block
+* cookies
+* box shadow
+* this keyword
+
+
 
 
 
