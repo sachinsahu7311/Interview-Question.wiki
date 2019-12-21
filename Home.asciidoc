@@ -63,7 +63,7 @@ javascript proxy https://codeburst.io/why-to-use-javascript-proxy-5cdc69d943e3
 
 Generator-Yield/Next & Async-Await https://codeburst.io/javascript-generator-yield-next-async-await-e428b0cb52e4
 
-* $apply, $watch and $digest in angularjs.
+
 * Nested Routing 
 * Databinding
 * Custom Directive.
@@ -82,50 +82,76 @@ Generator-Yield/Next & Async-Await https://codeburst.io/javascript-generator-yie
 * Factory Method.
 * Why used ng-source
 * Document.ready and window.ready.
-* $resources in angular js.
-* how to reduce digest cycle time.
-* Linking function in angular js.
-* Scope hierarchy and how many scores used in angular js.
-* $q in angular js.
+
 * Display none and Display hide in CSS.
 * Encapsulation in angular js.
-* Singleton Object.
-* Different between callback and promises.
-* How to create SVG image.
+
 * How to restrict $watch.
 * How to load a large number of images.
 * $broadcast, $emit, $on.
-* Different between div and header.
-* Different ways to hide id in CSS.
+
 * ng-repeat and ng-options.
 * Count duplicate number in javascript
 * Share data between one component to other components
 * for each reduce filter when used
 * Multi-threaded javascript  
 * Compare React with other JavaScript frameworks.  
-* Provider and service
-* decorates in typescript
+
+
+
+
+* adapter web design
+
+* how the server knows the request is come from browser and mobile
+
+
+#Personal
+* what is your current role in the project.
+
+
+#HTML
+* content security policy in HTML
+* semantic tag in HTML and why we use
 * Broadcom CSS 
 * show ellipse in text
-* adapter web design
-* content security policy in HTML
-* how the server knows the request is come from browser and mobile
-* semantic tag in HTML and why we use
-* what is your current role in the project.
+* Different between div and header.
+* Different ways to hide id in CSS.
+
+#Agular
 * sass in include and import.
 * view child in angular
 * communication between component
+* Provider and service
+
+#AngularJS
+* Provider and service
+* $resources in angular js.
+* how to reduce digest cycle time.
+* Linking function in angular js.
+* Scope hierarchy and how many scores used in angular js.
+* $q in angular js.
+* $apply, $watch and $digest in angularjs.
+
+#TypeScript
 * namespace in typescript
 * Inerface in typescript
 * static type in typescript
-* Javascript single thread or multi
-* filter reduce map
-* css inline inline block
-* cookies
-* box shadow
+* decorates in typescript
+
+
+#Javascript
 * this keyword
 * Event loop
+* Javascript single thread or multi
+* filter reduce map
+* cookies
+* Singleton Object.
+* Different between callback and promises.
+* How to create SVG image.
 
+#CSS
+* css inline inline block
+* box-shadow
 
 
 
