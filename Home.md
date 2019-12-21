@@ -105,11 +105,11 @@ Generator-Yield/Next & Async-Await https://codeburst.io/javascript-generator-yie
 * how the server knows the request is come from browser and mobile
 
 
-#Personal
+### Personal
 * what is your current role in the project.
 
 
-#HTML
+### HTML
 * content security policy in HTML
 * semantic tag in HTML and why we use
 * Broadcom CSS 
@@ -117,13 +117,13 @@ Generator-Yield/Next & Async-Await https://codeburst.io/javascript-generator-yie
 * Different between div and header.
 * Different ways to hide id in CSS.
 
-#Agular
+### Agular
 * sass in include and import.
 * view child in angular
 * communication between component
 * Provider and service
 
-#AngularJS
+### AngularJS
 * Provider and service
 * $resources in angular js.
 * how to reduce digest cycle time.
@@ -132,14 +132,14 @@ Generator-Yield/Next & Async-Await https://codeburst.io/javascript-generator-yie
 * $q in angular js.
 * $apply, $watch and $digest in angularjs.
 
-#TypeScript
+### TypeScript
 * namespace in typescript
 * Inerface in typescript
 * static type in typescript
 * decorates in typescript
 
 
-#Javascript
+### Javascript
 * this keyword
 * Event loop
 * Javascript single thread or multi
@@ -149,7 +149,7 @@ Generator-Yield/Next & Async-Await https://codeburst.io/javascript-generator-yie
 * Different between callback and promises.
 * How to create SVG image.
 
-#CSS
+### CSS
 * css inline inline block
 * box-shadow
 
