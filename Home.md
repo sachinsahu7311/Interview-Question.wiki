@@ -1,13 +1,13 @@
 
-.  which method call for repeating array.
-.  z index,box size border,
-.  which class use for showing div in mobile bootstrap
-.  call apply bind
-. clouser
-. extend method
-. difference between angular 1 and 2
-. what is component
-. how to improve performance in website
+* which method call for repeating array.
+* z index,box size border,
+* which class use for showing div in mobile bootstrap
+* call apply bind
+* clouser
+* extend method
+* difference between angular 1 and 2
+* what is component
+* how to improve performance in website
 * CSS Pre-Processors: SASS, LESS
 * array data type
 * service factoey
@@ -46,22 +46,22 @@
 * String in javascript
 * how string conversion happening
 * how to find complexity in program
-https://blog.webf.zone/front-end-javascript-interviews-in-2018-19-e17b0b10514[Latest question in medium]
+* https://blog.webf.zone/front-end-javascript-interviews-in-2018-19-e17b0b10514[Latest question in medium]
 
 written practise
-http://www.pskills.org/testresult.jsp
+* http://www.pskills.org/testresult.jsp
 
-https://www.sanfoundry.com/javascript-mcqs-web-browsers-i/
+* https://www.sanfoundry.com/javascript-mcqs-web-browsers-i/
 
-http://mcqspdfs.blogspot.com/2013/08/60-top-javascript-multiple-choice.html
+* http://mcqspdfs.blogspot.com/2013/08/60-top-javascript-multiple-choice.html
 
-Map reduce https://codeburst.io/write-beautiful-javascript-with-%CE%BB-fp-es6-350cd64ab5bf
+* Map reduce https://codeburst.io/write-beautiful-javascript-with-%CE%BB-fp-es6-350cd64ab5bf
 
-this keybord https://blog.bitsrc.io/what-is-this-in-javascript-3b03480514a7
+* this keybord https://blog.bitsrc.io/what-is-this-in-javascript-3b03480514a7
 
-javascript proxy https://codeburst.io/why-to-use-javascript-proxy-5cdc69d943e3
+* javascript proxy https://codeburst.io/why-to-use-javascript-proxy-5cdc69d943e3
 
-Generator-Yield/Next & Async-Await https://codeburst.io/javascript-generator-yield-next-async-await-e428b0cb52e4
+* Generator-Yield/Next & Async-Await https://codeburst.io/javascript-generator-yield-next-async-await-e428b0cb52e4
 
 
 * Nested Routing 
