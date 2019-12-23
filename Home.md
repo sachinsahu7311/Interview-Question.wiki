@@ -148,10 +148,25 @@ written practise
 * Singleton Object.
 * Different between callback and promises.
 * How to create SVG image.
+* Deeo copy and shallow copy
+* Object.create and object.assign deifference
+* If typeOf inside if condition then which condition true if(typeOf(a))
+* closure
+* Function inside variable how we can access
+* Prototype
+* Truthy and falsy in javascript
+* Random number program in javascrit
+* Iterate all object key and push into Array
+* Arrow function
+* JS memory Management
 
 ### CSS
 * css inline inline block
 * box-shadow
+* Show div in center of screen
+
+Why we use backbone js
+
 
 
 
