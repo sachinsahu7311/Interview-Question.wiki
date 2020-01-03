@@ -159,11 +159,53 @@ written practise
 * Iterate all object key and push into Array
 * Arrow function
 * JS memory Management
+* which method call for repeating array.
+* call apply bind
+* clouser
+* extend method
+* array data type
+* javascript data type
+* sort array by default and reverse array
+* stop propagation and prevent default
+* prototype in javascript
+* using set timeout print for loop
+* call 5 api and if any one is fail print message using promise and callback
+* how to load java script synchronous and asynchronous load in html.
+* write closure
+* prototype in javascript deeply
+* how to set browser back button operation in code (window.back).
+* cookies,local storage,session storage
+* Call Stack in javascript
+* Event loop in javascript
+* Design pattern
+* Compare two objects in javascript
+* Null and undefined
+* how to find complexity in program
+* javascript proxy
+* Generator-Yield/Next & Async-Await
+* Overloading in JS.
+* Count duplicate number in javascript
+* Compare two objects in javascript
 
 ### CSS
 * css inline inline block
 * box-shadow
 * Show div in center of screen
+* z index,box size border,
+* which class use for showing div in mobile bootstrap
+* how to improve performance in website
+* CSS Pre-Processors: SASS, LESS
+* div and span
+* three div in same line
+* text middle align always without using vertical allign
+* if div have width height if give inline-block,block,inline what will be effect to div
+* if five div have 20 px width then give border 3 px then what is happening
+* Hoisting
+* Bootstrap Layout
+* Grid Layout
+* Selector in css.
+* Box model, pseudo classes.
+* Html5 Api.
 
 Why we use backbone js
 
