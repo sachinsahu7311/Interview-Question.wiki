@@ -1,31 +1,14 @@
 
-* which method call for repeating array.
-* z index,box size border,
-* which class use for showing div in mobile bootstrap
-* call apply bind
-* clouser
-* extend method
 * difference between angular 1 and 2
 * what is component
 * how to improve performance in website
 * CSS Pre-Processors: SASS, LESS
-* array data type
 * service factoey
 * form validation and field
 * angular disadvantage
-* javascript data type
-* div and span
-* three div in same line
 * javascript material
-* sort array by default and reverse array
-* stop propagation and prevent default
-* prototype in javascript
 * Custom directive
 * How can I pass variables between controllers?
-* If array is [1,2,18,-7,6,-5,2,1]=21 find highest sum of number -> iterate only once
-* If array is [1,3,5,77,12-20,55,3,22-30] get all value in -
-* using set timeout print for loop
-* call 5 api and if any one is fail print message using promise and callback
 * how to load java script synchronous and asynchronous load in html.
 * text middle align always without  using vertical allign
 * if div have width height if give inline-block,block,inline what will be effect to div
@@ -34,16 +17,7 @@
 * prototype in javascript deeply
 * how to set browser back button operation in code (window.back).
 * set router in angular
-* cookies,local storage,session storage
-* Call Stack in javascript
-* Event loop in javascript
-* Design pattern
 * Use of directive 
-* Compare two objects in javascript
-* Null and undefined
-* Bootstrap Layout
-* Grid Layout
-* String in javascript
 * how string conversion happening
 * how to find complexity in program
 * https://blog.webf.zone/front-end-javascript-interviews-in-2018-19-e17b0b10514[Latest question in medium]
@@ -74,8 +48,6 @@ written practise
 * Cache
 * httpbackend in angularjs.
 * Html5 Api.
-* Overloading in JS.
-* Hoisting
 * Navigation in HTML.
 * Filter for searching in angular js.
 * Local Storage, Cookies, and Session.
@@ -91,9 +63,7 @@ written practise
 * $broadcast, $emit, $on.
 
 * ng-repeat and ng-options.
-* Count duplicate number in javascript
 * Share data between one component to other components
-* for each reduce filter when used
 * Multi-threaded javascript  
 * Compare React with other JavaScript frameworks.  
 
