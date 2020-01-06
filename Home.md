@@ -102,6 +102,7 @@ written practise
 * service 
 * How many types of data binding
 * Routing where to defined
+* *ngFor why we use *
 
 ### AngularJS
 * Provider and service
