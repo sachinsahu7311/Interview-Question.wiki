@@ -92,6 +92,16 @@ written practise
 * view child in angular
 * communication between component
 * Provider and service
+* Share data between one component to other components
+* ng-repeat and ng-options.
+* Different between UI-Routing and Ng-Routing.
+* Nested Routing
+* set router in angular
+* Use of directive
+* Custom directive
+* service 
+* How many types of data binding
+* Routing where to defined
 
 ### AngularJS
 * Provider and service
