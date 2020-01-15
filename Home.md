@@ -103,6 +103,8 @@ written practise
 * How many types of data binding
 * Routing where to defined
 * *ngFor why we use *
+* jit and aot compiler
+* ng build and ng build --prod
 
 ### AngularJS
 * Provider and service
