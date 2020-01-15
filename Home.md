@@ -86,6 +86,7 @@ written practise
 * show ellipse in text
 * Different between div and header.
 * Different ways to hide id in CSS.
+* create table structure without using table tag
 
 ### Agular
 * sass in include and import.
