@@ -106,6 +106,11 @@ written practise
 * *ngFor why we use *
 * jit and aot compiler
 * ng build and ng build --prod
+* ngDocheck
+* filter in angular
+* Subject
+* Observable
+* can activate route
 
 ### AngularJS
 * Provider and service
@@ -170,11 +175,14 @@ written practise
 * Overloading in JS.
 * Count duplicate number in javascript
 * Compare two objects in javascript
+* create queue and push element 
+* reverse queue element
+
 
 ### CSS
-* css inline inline block
+* CSS inline-block
 * box-shadow
-* Show div in center of screen
+* Show div in center of the screen
 * z index,box size border,
 * which class use for showing div in mobile bootstrap
 * how to improve performance in website
