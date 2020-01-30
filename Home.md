@@ -111,6 +111,7 @@ written practise
 * Subject
 * Observable
 * can activate route
+* Difference Between decorater and annotation
 
 ### AngularJS
 * Provider and service
