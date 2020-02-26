@@ -112,6 +112,8 @@ written practise
 * Observable
 * can activate route
 * Difference Between decorater and annotation
+* Change Detection Strategy in angular
+* Angular ng-template, ng-container, and ngTemplateOutlet
 
 ### AngularJS
 * Provider and service
