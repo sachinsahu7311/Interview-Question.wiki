@@ -114,6 +114,12 @@ written practise
 * Difference Between decorater and annotation
 * Change Detection Strategy in angular
 * Angular ng-template, ng-container, and ngTemplateOutlet
+*  interceptor
+* activate Route
+* change color of text directive
+* types of the module in angular js
+* interface and abstract
+
 
 ### AngularJS
 * Provider and service
@@ -198,11 +204,16 @@ written practise
 * Hoisting
 * Bootstrap Layout
 * Grid Layout
-* Selector in css.
-* Box model, pseudo classes.
-* Html5 Api.
+* Selector in CSS.
+* Box model, pseudo-classes.
+* Html5 API.
 
 Why we use backbone js
+
+SQL -
+* Delete Duplicate row in the table.
+* Get the highest salary in SQL
+
 
 
 
