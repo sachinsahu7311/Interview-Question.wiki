@@ -119,6 +119,14 @@ written practise
 * change color of text directive
 * types of the module in angular js
 * interface and abstract
+* Pure pipe and impure pipe
+* what is observable
+* what is @injectable
+* subject and subject behavior
+* singleton pattern and factory pattern
+* Immutable 
+* change detection policy in angular
+* Structural directive & Attribute directive
 
 
 ### AngularJS
@@ -186,6 +194,8 @@ written practise
 * Compare two objects in javascript
 * create queue and push element 
 * reverse queue element
+* Shall copy and deep copy;
+* 
 
 
 ### CSS
