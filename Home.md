@@ -136,7 +136,8 @@ written practise
 * Linking function in angular js.
 * Scope hierarchy and how many scores used in angular js.
 * $q in angular js.
-* $apply, $watch and $digest in angularjs.
+* $apply, $watch and $digest in angular js.
+* ViewEncapsulation
 
 ### TypeScript
 * namespace in typescript
