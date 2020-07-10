@@ -127,6 +127,8 @@ written practise
 * Immutable 
 * change detection policy in angular
 * Structural directive & Attribute directive
+* Call 10 api in one function
+hosting
 
 
 ### AngularJS
