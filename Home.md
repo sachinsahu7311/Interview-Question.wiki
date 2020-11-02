@@ -87,6 +87,7 @@ written practise
 * Different between div and header.
 * Different ways to hide id in CSS.
 * create table structure without using table tag
+* Progressive Rendering
 
 ### Agular
 * sass in include and import.
@@ -220,6 +221,7 @@ hosting
 * Selector in CSS.
 * Box model, pseudo-classes.
 * Html5 API.
+* CSS Combinators
 
 Why we use backbone js
 
