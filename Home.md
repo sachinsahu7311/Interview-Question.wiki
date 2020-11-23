@@ -88,6 +88,9 @@ written practise
 * Different ways to hide id in CSS.
 * create table structure without using table tag
 * Progressive Rendering
+* why we use html5 
+* benifits of usig html5 tag
+* difference between svg canvas
 
 ### Agular
 * sass in include and import.
@@ -199,7 +202,8 @@ hosting
 * create queue and push element 
 * reverse queue element
 * Shall copy and deep copy;
-* 
+* defer and async
+* cookies and local storage and session storage
 
 
 ### CSS
