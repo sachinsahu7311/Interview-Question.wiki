@@ -113,6 +113,8 @@ written practise
 * ngDocheck
 * filter in angular
 * Subject
+* ng content and ng-template
+* ng-store in angular
 * Observable
 * can activate route
 * Difference Between decorater and annotation
