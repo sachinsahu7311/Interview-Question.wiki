@@ -235,6 +235,29 @@ SQL -
 * Delete Duplicate row in the table.
 * Get the highest salary in SQL
 
+# NodeJS
+1. .env file
+2. handle cors error without cors module -> We can create a middleware and include in our server file like:
+    var allowCrossDomain = function(req, res, next) {
+        res.header('Access-Control-Allow-Origin', 'example.com');
+        res.header('Access-Control-Allow-Methods', 'GET,PUT,POST,DELETE');
+        res.header('Access-Control-Allow-Headers', 'Content-Type');
+        next();
+    }
+3. If the user is not online and I have to send notification to that user => based on the userId
+4. Send notification to multiple users at a same time
+5. Event loop
+6. Heap out of memory
+7. exports vs module.exports
+8. EventEmitter
+9. Advantages of Node.js
+10. Node.js runs on a single core isn't it overhead to that single core and application slows down in some time.
+11. error first callback.
+12. How node.js prevents blocking code
+13. Asynchronous vs non-blocking
+14. In which scenario try catch block will be used in node.js
+15. Execution context vs call stack -> https://medium.com/joonsikyang/execution-contexts-and-the-call-stack-cf53679b2c39
+
 
 
 
