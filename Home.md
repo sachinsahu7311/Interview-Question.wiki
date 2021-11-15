@@ -145,7 +145,14 @@ hosting
 * Scope hierarchy and how many scores used in angular js.
 * $q in angular js.
 * $apply, $watch and $digest in angular js.
-* ViewEncapsulation
+* View Encapsulation
+* Router events
+* HTTP interceptor
+* how to get value in router and pass in other router
+* how to again reinitialize the service in angular
+* Difference between observable and subject
+
+
 
 ### TypeScript
 * namespace in typescript
