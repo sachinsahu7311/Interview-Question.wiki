@@ -213,6 +213,7 @@ hosting
 * Shall copy and deep copy;
 * defer and async
 * cookies and local storage and session storage
+* pure and impure function
 
 
 ### CSS
