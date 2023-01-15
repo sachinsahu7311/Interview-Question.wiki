@@ -134,6 +134,9 @@ written practise
 * change detection policy in angular
 * Structural directive & Attribute directive
 * Call 10 api in one function
+* onpush method in angular
+* use of browser module
+* where to define base path in angular
 hosting
 
 
@@ -151,6 +154,7 @@ hosting
 * how to get value in router and pass in other router
 * how to again reinitialize the service in angular
 * Difference between observable and subject
+
 
 
 
