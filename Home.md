@@ -78,6 +78,18 @@ written practise
 ### Personal
 * what is your current role in the project.
 
+### React
+* What is pre component in react
+* What is refs and callback and error callback 
+* what is state in react
+* controller and uncontroller
+* error fistcallbaack
+* context api
+* lifecycle react
+* lifecycle hooks
+* what is jsx
+* soread and rest operator
+
 
 ### HTML
 * content security policy in HTML
