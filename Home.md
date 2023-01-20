@@ -89,6 +89,7 @@ written practise
 * lifecycle hooks
 * what is jsx
 * soread and rest operator
+* webpack 
 
 
 ### HTML
