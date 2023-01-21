@@ -90,6 +90,8 @@ written practise
 * what is jsx
 * soread and rest operator
 * webpack 
+* react portal
+* when component is retender.
 
 
 ### HTML
