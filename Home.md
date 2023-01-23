@@ -106,6 +106,10 @@ written practise
 * why we use html5 
 * benifits of usig html5 tag
 * difference between svg canvas
+* what is reducer and action in redux
+* what is flux in react 
+* component in react
+* what is jsx and how it is render in browser
 
 ### Agular
 * sass in include and import.
@@ -233,6 +237,7 @@ hosting
 * defer and async
 * cookies and local storage and session storage
 * pure and impure function
+* how to set and get the cookies
 
 
 ### CSS
