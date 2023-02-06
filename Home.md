@@ -186,6 +186,7 @@ hosting
 * how to get value in router and pass in other router
 * how to again reinitialize the service in angular
 * Difference between observable and subject
+* hot and cold obserable
 
 
 
