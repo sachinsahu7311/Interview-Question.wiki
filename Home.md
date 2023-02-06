@@ -156,7 +156,20 @@ written practise
 * onpush method in angular
 * use of browser module
 * where to define base path in angular
+* dynamic component in angular
+* In which scenarious we can use intersceptor
+
 hosting
+
+### scss
+* mixin and include
+
+### rxjs
+* switchmap and concatmap
+* combinelatest
+* partial
+* required
+
 
 
 ### AngularJS
