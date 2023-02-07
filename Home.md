@@ -92,6 +92,13 @@ written practise
 * webpack 
 * react portal
 * when component is retender.
+* componenet rerendering in react
+* middleware in react
+* react keys
+* react list
+* use callback and use memo
+* react lifecycle
+
 
 
 ### HTML
