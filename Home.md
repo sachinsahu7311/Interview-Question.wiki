@@ -165,6 +165,13 @@ written practise
 * where to define base path in angular
 * dynamic component in angular
 * In which scenarious we can use intersceptor
+* How to load angular module not app module
+* what is difference between dev dependency and dependency
+* How to load dynamic component 
+* Make service as option in angular
+* sent data from router
+* when we use ng container and ng if
+
 
 hosting
 
