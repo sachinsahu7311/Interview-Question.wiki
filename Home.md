@@ -318,6 +318,20 @@ SQL -
 14. In which scenario try catch block will be used in node.js
 15. Execution context vs call stack -> https://medium.com/joonsikyang/execution-contexts-and-the-call-stack-cf53679b2c39
 
+1. why we use generator funtion .in which scenarious we have to use this
+1. had you ever config before deployment job job will run in github or validation check
+1. html injection
+1. new feature in angular 13
+1. angular universal
+1. redux why we used and how
+1. promise async await performance
+1. jest and karma difference
+1. react version you used
+1. node  worker
+1. rest api principle
+1. node cluster 
+1. how you manager angular application secuirty 
+1. if you saved on session in one tab and pen other so same session will work or create other
 
 
 
