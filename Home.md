@@ -98,6 +98,9 @@ written practise
 * react list
 * use callback and use memo
 * react lifecycle
+* usereducer
+* how to optimize react app
+* lazy loading in react
 
 
 
@@ -271,6 +274,7 @@ hosting
 ### CSS
 * CSS inline-block
 * box-shadow
+* piller of media query css
 * Show div in center of the screen
 * z index,box size border,
 * which class use for showing div in mobile bootstrap
