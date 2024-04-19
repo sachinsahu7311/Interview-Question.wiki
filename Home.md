@@ -101,6 +101,9 @@ written practise
 * usereducer
 * how to optimize react app
 * lazy loading in react
+* How to reload the component in react.
+* difference between callback and useeffect
+* 
 
 
 
