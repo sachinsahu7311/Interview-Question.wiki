@@ -272,6 +272,8 @@ hosting
 * cookies and local storage and session storage
 * pure and impure function
 * how to set and get the cookies
+* difference between promise and async await 
+* rest operator shallow copy how to do .
 
 
 ### CSS
