@@ -345,12 +345,5 @@ SQL -
 
 
 
-function containsMaliciousCommands(urlString) {
-    // Regular expressions to match common malicious commands
-    const maliciousCommandsRegex = /(sleep\(|blind|%20and%20%27sleep%27=%27blind|mongodb|nosql|select%20|insert%20|update%20|delete%20|drop%20|union%20|schema%20|exec\(|shell\(|cmd\(|;|%3B|%0B|%0C|%09|%0A|%0D|%20)|\Wselect\b|\Winsert\b|\Wupdate\b|\Wdelete\b|\Wdrop\b|\Wunion\b|\Wschema\b|\Wexec\b|\Wshell\b|\Wcmd\b|\Wsleep\b|\Wblind\b/i;
-
-    // Check if the URL string contains any malicious commands
-    return maliciousCommandsRegex.test(urlString);
-}
 
  
