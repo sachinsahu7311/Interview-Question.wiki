@@ -79,7 +79,7 @@ written practise
 * what is your current role in the project.
 
 ### React
-* What is pre component in react
+* What is pure component in react
 * What is refs and callback and error callback 
 * what is state in react
 * controller and uncontroller
