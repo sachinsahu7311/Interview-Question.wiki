@@ -103,7 +103,9 @@ written practise
 * lazy loading in react
 * How to reload the component in react.
 * difference between callback and useeffect
-* 
+* solid design principle
+* use effect what is the effect in react documentation what kind of effect
+* If we need to add any header in all api how to add in react
 
 
 
@@ -216,6 +218,7 @@ hosting
 * Inerface in typescript
 * static type in typescript
 * decorates in typescript
+* what is exmascript and javascript 
 
 
 ### Javascript
@@ -274,6 +277,7 @@ hosting
 * how to set and get the cookies
 * difference between promise and async await 
 * rest operator shallow copy how to do .
+* what is the difference between indexDb and local storage 
 
 
 ### CSS
