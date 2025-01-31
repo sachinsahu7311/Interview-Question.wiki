@@ -106,6 +106,7 @@ written practise
 * solid design principle
 * use effect what is the effect in react documentation what kind of effect
 * If we need to add any header in all api how to add in react
+* without rendering page call function in react
 
 
 
