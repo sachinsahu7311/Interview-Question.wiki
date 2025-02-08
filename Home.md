@@ -348,6 +348,15 @@ SQL -
 1. how you manager angular application secuirty 
 1. if you saved on session in one tab and pen other so same session will work or create other
 
+# Agile
+1. Sprint how many weeks and how much we increase.
+2. "grooming" in Agile
+3. Performance Improvement Plan
+4 . story point for each developer in one sprint 
+5. how to get project recuirement in agile what discussion is called 
+6. Agile and SDLC
+ 
+
 
 
 
